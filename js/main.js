@@ -178,6 +178,10 @@
       ? `<a class="btn secondary" href="${game.privacyUrl}">${t('btn_privacy')}</a>`
       : '';
 
+    const appAdsLink = game.appAdsUrl
+      ? `<a class="modal-ads-link" href="${game.appAdsUrl}" target="_blank" rel="noopener noreferrer">${t('btn_app_ads')}</a>`
+      : '';
+
     body.innerHTML = `
       <div class="modal-game-header">
         ${
@@ -200,6 +204,7 @@
         ${privacyCta}
         <button type="button" class="btn secondary" data-close-modal>${t('modal_close')}</button>
       </div>
+      ${appAdsLink}
     `;
 
     modal.classList.remove('hidden');

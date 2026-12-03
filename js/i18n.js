@@ -34,6 +34,7 @@
       btn_details: 'Ver detalles',
       btn_notify: 'En desarrollo',
       btn_privacy: 'Política de privacidad',
+      btn_app_ads: 'Fichero de anuncios (app-ads.txt)',
       gallery_kicker: 'ESCAPARATE VIALIX V2',
       gallery_title: 'Así luce la nueva versión',
       gallery_sub:
@@ -100,6 +101,7 @@
       btn_details: 'View details',
       btn_notify: 'In development',
       btn_privacy: 'Privacy Policy',
+      btn_app_ads: 'Ads file (app-ads.txt)',
       gallery_kicker: 'VIALIX V2 SHOWCASE',
       gallery_title: 'Inside the latest update',
       gallery_sub:

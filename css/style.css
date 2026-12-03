@@ -1140,6 +1140,23 @@ a {
   flex: 1 1 160px;
 }
 
+.modal-ads-link {
+  display: block;
+  width: fit-content;
+  margin: 10px auto 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  opacity: 0.85;
+}
+
+.modal-ads-link:hover {
+  color: var(--accent2);
+  opacity: 1;
+}
+
 /* Lightbox */
 .lightbox-stage {
   position: relative;

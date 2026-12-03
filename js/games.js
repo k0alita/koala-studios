@@ -14,6 +14,7 @@
       platform: 'Android · Google Play',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.koalastudios.colorsort',
       privacyUrl: './vialix-privacy.html',
+      appAdsUrl: './app-ads.txt',
       icon: './assets/vialix/icon-512.png',
       banner: './assets/vialix/feature-graphic-1024x500.png',
       accentColors: ['#ff4d6d', '#ffbe0b', '#2ec4b6', '#00bbf9', '#8f6bff'],
