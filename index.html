@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141634" />
+    <title>Koala Studios — Juegos de Puzzle Relajantes para Android</title>
+    <meta
+      name="description"
+      content="Koala Studios crea juegos de puzzle y lógica relajantes para Android, sin temporizadores y jugables sin internet. Descubre Vialix: Puzzle Agua y Colores V2."
+    />
+    <link rel="icon" type="image/png" href="./assets/vialix/icon-512.png" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Koala Studios — Juegos de Puzzle Relajantes para Android" />
+    <meta
+      property="og:description"
+      content="Descubre Vialix V2 y los próximos juegos indie de lógica sin conexión creados por Koala Studios."
+    />
+    <meta property="og:image" content="./assets/vialix/feature-graphic-1024x500.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Koala Studios — Indie Android Puzzle Games" />
+    <meta
+      name="twitter:description"
+      content="Relaxing offline puzzle games crafted for Android. Download Vialix V2 free on Google Play."
+    />
+    <meta name="twitter:image" content="./assets/vialix/feature-graphic-1024x500.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Koala Studios",
+            "description": "Indie Android game studio focused on relaxing, offline-ready puzzle games."
+          },
+          {
+            "@type": "VideoGame",
+            "name": "Vialix: Puzzle Agua y Colores",
+            "applicationCategory": "Game",
+            "operatingSystem": "Android",
+            "gamePlatform": "Google Play",
+            "author": {
+              "@type": "Organization",
+              "name": "Koala Studios"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="bg-orbs" aria-hidden="true">
+      <div class="bg-orb a"></div>
+      <div class="bg-orb b"></div>
+      <div class="bg-orb c"></div>
+    </div>
+
+    <header class="site-nav">
+      <div class="container nav-inner">
+        <a class="brand-link" href="./index.html" aria-label="Koala Studios">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+              <circle cx="7" cy="9" r="5" fill="#8f6bff" />
+              <circle cx="21" cy="9" r="5" fill="#8f6bff" />
+              <circle cx="14" cy="15" r="8.5" fill="#2c285e" stroke="#ffd43b" stroke-width="2" />
+              <ellipse cx="14" cy="16" rx="2.4" ry="3.2" fill="#ffd43b" />
+              <circle cx="10.2" cy="13.5" r="1.2" fill="#ffffff" />
+              <circle cx="17.8" cy="13.5" r="1.2" fill="#ffffff" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Koala Studios</strong>
+            <span>Indie Puzzles</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="#juegos" data-i18n="nav_games">Juegos</a>
+          <a href="#destacado" data-i18n="nav_gallery">Vialix V2</a>
+          <a href="#estudio" data-i18n="nav_studio">Estudio</a>
+          <a href="./privacy.html" data-i18n="nav_privacy">Privacidad</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="lang-toggle" class="lang-btn" type="button">ES · EN</button>
+          <button
+            id="nav-toggle"
+            class="nav-toggle"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Menú móvil">
+        <a href="#juegos" data-i18n="nav_games">Juegos</a>
+        <a href="#destacado" data-i18n="nav_gallery">Vialix V2</a>
+        <a href="#estudio" data-i18n="nav_studio">Estudio</a>
+        <a href="./privacy.html" data-i18n="nav_privacy">Privacidad</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" />
+              </svg>
+              <span data-i18n="hero_badge">ESTUDIO INDIE ANDROID · PUZZLES RELAJANTES</span>
+            </div>
+
+            <h1>
+              <span data-i18n="hero_title_1">Juegos pequeños,</span>
+              <span class="accent-line" data-i18n="hero_title_2">detalles infinitos.</span>
+            </h1>
+
+            <p class="hero-desc" data-i18n="hero_desc">
+              En Koala Studios diseñamos juegos de lógica y puzzles para móvil sin temporizadores ni estrés: estética luminosa, partidas sin internet y progresión pensada para disfrutar cada movimiento.
+            </p>
+
+            <div class="hero-ctas">
+              <a
+                class="btn gold"
+                href="https://play.google.com/store/apps/details?id=com.koalastudios.colorsort"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="hero_cta_play"
+              >
+                Descargar Vialix en Google Play
+              </a>
+              <a class="btn secondary" href="#juegos" data-i18n="hero_cta_catalog">Explorar juegos</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-box">
+                <strong data-i18n="stat_levels_val">100+</strong>
+                <span data-i18n="stat_levels_lbl">Niveles + infinito</span>
+              </div>
+              <div class="stat-box">
+                <strong data-i18n="stat_offline_val">100%</strong>
+                <span data-i18n="stat_offline_lbl">Jugable sin internet</span>
+              </div>
+              <div class="stat-box">
+                <strong data-i18n="stat_lang_val">ES / EN</strong>
+                <span data-i18n="stat_lang_lbl">Doble idioma</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="spotlight-card">
+            <div class="spotlight-top">
+              <span class="spotlight-badge" data-i18n="spotlight_pill">NUEVA VERSIÓN V2.0</span>
+              <div class="vial-emblem" aria-hidden="true">
+                <div class="vial-tube">
+                  <i style="background:#ff4d6d"></i>
+                  <i style="background:#ffbe0b"></i>
+                  <i style="background:#2ec4b6"></i>
+                </div>
+                <div class="vial-tube tall">
+                  <i style="background:#00bbf9"></i>
+                  <i style="background:#9b5de5"></i>
+                  <i style="background:#ff4d6d"></i>
+                  <i style="background:#ffbe0b"></i>
+                </div>
+                <div class="vial-tube">
+                  <i style="background:#2ec4b6"></i>
+                  <i style="background:#00bbf9"></i>
+                  <i style="background:#9b5de5"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="spotlight-banner">
+              <img
+                src="./assets/vialix/feature-graphic-1024x500.png"
+                alt="Vialix: Puzzle Agua y Colores"
+              />
+            </div>
+
+            <div class="spotlight-footer">
+              <div class="spotlight-app">
+                <img src="./assets/vialix/icon-512.png" alt="Icono de Vialix" />
+                <div>
+                  <strong>Vialix</strong>
+                  <small data-i18n="spotlight_sub">Puzzle de agua y colores · Gratis en Android</small>
+                </div>
+              </div>
+              <a class="btn violet sm" href="#destacado" data-i18n="spotlight_open_gallery">
+                Ver capturas V2
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="juegos" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-i18n="catalog_kicker">CATÁLOGO DE JUEGOS</span>
+              <h2 data-i18n="catalog_title">Nuestros proyectos</h2>
+              <p class="section-sub" data-i18n="catalog_sub">
+                Títulos propios creados con mimo. Empezamos con Vialix y seguimos preparando nuevas experiencias para Android.
+              </p>
+            </div>
+
+            <div id="catalog-filters" class="filter-pills" role="group" aria-label="Filtrar juegos">
+              <button type="button" class="filter-pill active" data-filter="all" data-i18n="filter_all">
+                Todos
+              </button>
+              <button type="button" class="filter-pill" data-filter="released" data-i18n="filter_released">
+                Disponibles
+              </button>
+              <button type="button" class="filter-pill" data-filter="coming-soon" data-i18n="filter_soon">
+                Próximamente
+              </button>
+            </div>
+          </div>
+
+          <div id="games-grid" class="games-grid"></div>
+        </div>
+      </section>
+
+      <section id="destacado" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-i18n="gallery_kicker">ESCAPARATE VIALIX V2</span>
+              <h2 data-i18n="gallery_title">Así luce la nueva versión</h2>
+              <p class="section-sub" data-i18n="gallery_sub">
+                Toca cualquier captura para ampliarla. Incluye Racha de Fuego, Cofres evolutivos, Calendario Mensual y 8 temas visuales.
+              </p>
+            </div>
+
+            <div class="gallery-controls">
+              <button id="gallery-prev" class="circle-nav-btn" type="button" aria-label="Anterior">‹</button>
+              <button id="gallery-next" class="circle-nav-btn" type="button" aria-label="Siguiente">›</button>
+            </div>
+          </div>
+
+          <div id="gallery-track" class="gallery-track"></div>
+        </div>
+      </section>
+
+      <section id="estudio" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-i18n="studio_kicker">NUESTRA FILOSOFÍA</span>
+              <h2 data-i18n="studio_title">Hecho por Koala Studios</h2>
+              <p class="section-sub" data-i18n="studio_sub">
+                Tres pilares que guían cada juego que publicamos en Google Play.
+              </p>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3 data-i18n="pillar_1_t">Sin estrés ni relojes</h3>
+              <p data-i18n="pillar_1_d">
+                Diseñamos para desconectar. Sin cuentas atrás agresivas ni bloqueos injustos: piensa a tu ritmo y relájate.
+              </p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                </svg>
+              </div>
+              <h3 data-i18n="pillar_2_t">Progresión que recompensa</h3>
+              <p data-i18n="pillar_2_d">
+                Todos los frascos y temas exclusivos de Vialix se pueden desbloquear jugando con rachas, estrellas o coronas diarias.
+              </p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </div>
+              <h3 data-i18n="pillar_3_t">Accesible y sin conexión</h3>
+              <p data-i18n="pillar_3_d">
+                Modo daltonismo integrado, traducciones ES/EN y partidas fluidas estés donde estés, incluso en modo avión.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand-link" href="./index.html">
+              <span class="brand-text">
+                <strong>Koala Studios</strong>
+                <span>Indie Android Studio</span>
+              </span>
+            </a>
+            <p data-i18n="footer_tagline">
+              Juegos móviles relajantes hechos con cariño para Android.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-i18n="footer_links_title">Recursos</h4>
+            <ul>
+              <li><a href="#juegos" data-i18n="nav_games">Juegos</a></li>
+              <li><a href="#destacado" data-i18n="nav_gallery">Vialix V2</a></li>
+              <li>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.koalastudios.colorsort"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google Play Store
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-i18n="footer_legal_title">Legal y Soporte</h4>
+            <ul>
+              <li><a href="./privacy.html" data-i18n="nav_privacy">Privacidad</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span data-i18n="footer_rights">© 2026 Koala Studios · Todos los derechos reservados</span>
+          <span>Android · Google Play</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de detalle del juego -->
+    <div id="game-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Detalle del juego">
+      <div class="modal-card">
+        <button class="modal-close-x" type="button" data-close-modal aria-label="Cerrar">×</button>
+        <div id="game-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Lightbox de capturas -->
+    <div id="lightbox" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Visor de capturas">
+      <div class="lightbox-stage">
+        <div class="lightbox-frame">
+          <button id="lightbox-prev" class="circle-nav-btn" type="button" aria-label="Captura anterior">‹</button>
+          <img id="lightbox-img" src="" alt="" />
+          <button id="lightbox-next" class="circle-nav-btn" type="button" aria-label="Captura siguiente">›</button>
+        </div>
+        <div class="lightbox-meta">
+          <span class="count" id="lightbox-counter">1 / 5</span>
+          <span id="lightbox-caption"></span>
+          <button class="btn secondary sm" type="button" data-close-lightbox data-i18n="modal_close">Cerrar</button>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="./js/games.js"></script>
+    <script defer src="./js/i18n.js"></script>
+    <script defer src="./js/main.js"></script>
+  </body>
+</html>
